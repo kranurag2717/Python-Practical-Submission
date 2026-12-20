@@ -1,0 +1,66 @@
+{
+    "summary": {
+        "total_records": 10,
+        "mean_score": 76.5,
+        "minimum_score": 48,
+        "maximum_score": 95,
+        "count_per_branch": {
+            "CSE": 4,
+            "ECE": 3,
+            "ME": 3
+        },
+        "threshold": 70,
+        "qualified_count": 7
+    },
+    "qualified_students": [
+        {
+            "ID": "1",
+            "Name": "Aarav",
+            "Branch": "CSE",
+            "Score": 88,
+            "Status": "Pass"
+        },
+        {
+            "ID": "2",
+            "Name": "Diya",
+            "Branch": "ECE",
+            "Score": 76,
+            "Status": "Pass"
+        },
+        {
+            "ID": "3",
+            "Name": "Kabir",
+            "Branch": "CSE",
+            "Score": 91,
+            "Status": "Pass"
+        },
+        {
+            "ID": "5",
+            "Name": "Rohan",
+            "Branch": "ECE",
+            "Score": 82,
+            "Status": "Pass"
+        },
+        {
+            "ID": "7",
+            "Name": "Vivaan",
+            "Branch": "ME",
+            "Score": 73,
+            "Status": "Pass"
+        },
+        {
+            "ID": "8",
+            "Name": "Anaya",
+            "Branch": "ECE",
+            "Score": 95,
+            "Status": "Pass"
+        },
+        {
+            "ID": "10",
+            "Name": "Sara",
+            "Branch": "ME",
+            "Score": 86,
+            "Status": "Pass"
+        }
+    ]
+}
